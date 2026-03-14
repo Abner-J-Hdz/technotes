@@ -1,0 +1,17 @@
+/home/user/technotes/src/TechNotes.Infrastructure/bin/Debug/net8.0/TechNotes.Infrastructure.deps.json
+/home/user/technotes/src/TechNotes.Infrastructure/bin/Debug/net8.0/TechNotes.Infrastructure.dll
+/home/user/technotes/src/TechNotes.Infrastructure/bin/Debug/net8.0/TechNotes.Infrastructure.pdb
+/home/user/technotes/src/TechNotes.Infrastructure/bin/Debug/net8.0/TechNotes.Application.dll
+/home/user/technotes/src/TechNotes.Infrastructure/bin/Debug/net8.0/TechNotes.Domain.dll
+/home/user/technotes/src/TechNotes.Infrastructure/bin/Debug/net8.0/TechNotes.Application.pdb
+/home/user/technotes/src/TechNotes.Infrastructure/bin/Debug/net8.0/TechNotes.Domain.pdb
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNotes.Infrastructure.csproj.AssemblyReference.cache
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNotes.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNotes.Infrastructure.AssemblyInfoInputs.cache
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNotes.Infrastructure.AssemblyInfo.cs
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNotes.Infrastructure.csproj.CoreCompileInputs.cache
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNote.8FBF7FC1.Up2Date
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNotes.Infrastructure.dll
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/refint/TechNotes.Infrastructure.dll
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/TechNotes.Infrastructure.pdb
+/home/user/technotes/src/TechNotes.Infrastructure/obj/Debug/net8.0/ref/TechNotes.Infrastructure.dll

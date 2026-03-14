@@ -1,0 +1,11 @@
+/home/user/technotes/src/TechNotes.Domain/bin/Debug/net8.0/TechNotes.Domain.deps.json
+/home/user/technotes/src/TechNotes.Domain/bin/Debug/net8.0/TechNotes.Domain.dll
+/home/user/technotes/src/TechNotes.Domain/bin/Debug/net8.0/TechNotes.Domain.pdb
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/TechNotes.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/TechNotes.Domain.AssemblyInfoInputs.cache
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/TechNotes.Domain.AssemblyInfo.cs
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/TechNotes.Domain.csproj.CoreCompileInputs.cache
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/TechNotes.Domain.dll
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/refint/TechNotes.Domain.dll
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/TechNotes.Domain.pdb
+/home/user/technotes/src/TechNotes.Domain/obj/Debug/net8.0/ref/TechNotes.Domain.dll
